@@ -1,0 +1,98 @@
+:root {
+  /* ==========================================================================
+     SHIVJAL INFRA — Locked Brand Colour System
+     ========================================================================== */
+  --color-midnight-navy: #101b2d;
+  --color-deep-navy: #17263b;
+  --color-champagne-gold: #d4af75;
+  --color-warm-ivory: #f8f5ef;
+  --color-soft-beige: #e8ded0;
+  --color-white: #ffffff;
+  --color-charcoal: #25282d;
+
+  /* Controlled Alpha Variants (derived strictly from locked brand colours) */
+  --gold-hairline: rgba(212, 175, 117, 0.22);
+  --gold-border: rgba(212, 175, 117, 0.42);
+  --gold-wash: rgba(212, 175, 117, 0.08);
+  --navy-glass: rgba(16, 27, 45, 0.84);
+  --navy-scrim: rgba(16, 27, 45, 0.62);
+  --ivory-muted: rgba(248, 245, 239, 0.72);
+  --ivory-subtle: rgba(248, 245, 239, 0.14);
+  --charcoal-muted: rgba(37, 40, 45, 0.74);
+  --charcoal-border: rgba(37, 40, 45, 0.14);
+
+  /* Surface & Text Semantic Defaults (Dark Luxury Base) */
+  --bg-primary: var(--color-midnight-navy);
+  --bg-elevated: var(--color-deep-navy);
+  --text-primary: var(--color-warm-ivory);
+  --text-secondary: var(--color-soft-beige);
+  --accent-primary: var(--color-champagne-gold);
+
+  /* Subtle Architectural Lighting & Surface Gradients */
+  --gradient-navy-ambient: radial-gradient(
+      ellipse 70% 50% at 50% 0%,
+      rgba(212, 175, 117, 0.09) 0%,
+      transparent 70%
+    ),
+    linear-gradient(180deg, var(--color-midnight-navy) 0%, var(--color-deep-navy) 100%);
+  --gradient-deep-navy-vignette: radial-gradient(
+      circle at 82% 18%,
+      rgba(212, 175, 117, 0.08) 0%,
+      transparent 48%
+    ),
+    linear-gradient(160deg, var(--color-deep-navy) 0%, var(--color-midnight-navy) 100%);
+  --gradient-ivory-editorial: linear-gradient(
+    180deg,
+    var(--color-warm-ivory) 0%,
+    var(--color-soft-beige) 100%
+  );
+  --gradient-gold-rule: linear-gradient(
+    90deg,
+    transparent 0%,
+    var(--color-champagne-gold) 50%,
+    transparent 100%
+  );
+
+  /* Typography */
+  --font-display: 'Cormorant Garamond', Georgia, 'Times New Roman', serif;
+  --font-sans: 'Plus Jakarta Sans', system-ui, -apple-system, 'Segoe UI', sans-serif;
+
+  /* Type Scale (Fluid Responsive) */
+  --text-hero: clamp(2.75rem, 5.4vw, 4.75rem);
+  --text-h1: clamp(2.25rem, 4.2vw, 3.625rem);
+  --text-h2: clamp(1.75rem, 3vw, 2.625rem);
+  --text-h3: clamp(1.3125rem, 1.8vw, 1.625rem);
+  --text-h4: 1.125rem;
+  --text-body-lg: 1.0625rem;
+  --text-body: 0.96875rem;
+  --text-sm: 0.84375rem;
+  --text-xs: 0.75rem;
+
+  /* Spacing & Layout System */
+  --container-max: 1320px;
+  --container-narrow: 920px;
+  --gutter: clamp(1.25rem, 4vw, 4rem);
+  --section-py-compact: clamp(3rem, 5vw, 4.5rem);
+  --section-py-default: clamp(4.5rem, 7.5vw, 7rem);
+  --section-py-spacious: clamp(5.5rem, 9.5vw, 8.75rem);
+  --nav-height: 82px;
+
+  /* Consistent Border Radii */
+  --radius-none: 0px;
+  --radius-sm: 2px;
+  --radius-md: 4px;
+  --radius-lg: 8px;
+  --radius-pill: 999px;
+
+  /* Architectural Elevation Shadows */
+  --shadow-sm: 0 6px 20px rgba(16, 27, 45, 0.14);
+  --shadow-md: 0 18px 44px rgba(16, 27, 45, 0.28);
+  --shadow-lg: 0 28px 72px rgba(16, 27, 45, 0.44);
+  --shadow-light: 0 16px 40px rgba(37, 40, 45, 0.08);
+
+  /* Refined Transitions */
+  --ease-architectural: cubic-bezier(0.22, 1, 0.36, 1);
+  --duration-fast: 220ms;
+  --duration-base: 380ms;
+  --duration-slow: 620ms;
+}

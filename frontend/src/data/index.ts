@@ -1,0 +1,7 @@
+export * from './company'
+export * from './contact'
+export * from './gallery'
+export * from './projects'
+export * from './properties'
+export * from './reviews'
+export * from './services'
